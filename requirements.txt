@@ -1,0 +1,5 @@
+# LAB ONLY: intentionally outdated dependencies.
+# Flask 2.2.2 is affected by CVE-2023-30861 (fixed in 2.2.5).
+# setuptools 69.5.1 is affected by CVE-2024-6345 (fixed in 70.0.0).
+Flask==2.2.2
+setuptools==69.5.1

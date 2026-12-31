@@ -1,0 +1,3 @@
+# Remediated dependency versions for the CVEs documented in README.md.
+Flask==2.2.5
+setuptools==70.0.0
